@@ -71,7 +71,7 @@ If you are not setup to detect WPCS errors, consider the following steps.
 
 2. **Install PHP_CodeSniffer**
 
-   Install [PHPCS](https://github.com/squizlabs/PHP_CodeSniffer) by running the
+   Install [PHPCS](https://github.com/PHPCSStandards/PHP_CodeSniffer) by running the
    following command in your terminal:
    ```shell
    composer global require squizlabs/php_codesniffer
